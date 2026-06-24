@@ -1,0 +1,24 @@
+# Dependencias para el Sistema de Control de Cámara Ambiental
+
+# Opción 1: Instalar todo automáticamente con pip (recomendado para entornos virtuales):
+# pip install -r requirements.txt
+
+# Opción 2: Instalar cada dependencia manualmente.
+# Para Raspberry Pi, se recomienda usar 'sudo apt' cuando sea posible para las librerías de sistema.
+
+# --- Dependencias ---
+
+# 1. Para manejo de archivos Excel (funcionalidad opcional)
+#    Con apt: sudo apt install python3-openpyxl
+#    Con pip: pip install openpyxl
+openpyxl>=3.0.0
+
+# 2. Para control de hardware GPIO en Raspberry Pi
+#    Con apt (recomendado): sudo apt install python3-rpi.gpio
+#    Con pip:             pip install RPi.GPIO
+RPi.GPIO
+
+# 3. Para comunicación I2C con el sensor BME280
+#    Con apt (recomendado): sudo apt install python3-smbus
+#    Con pip:             pip install smbus2
+smbus2

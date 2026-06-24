@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+config_camara.json
+*.xlsx
+build/
+dist/
+*.spec
+*.exe
